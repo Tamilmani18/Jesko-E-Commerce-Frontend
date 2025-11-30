@@ -1,0 +1,63 @@
+// src/routes/_data.js
+export const SAMPLE_PRODUCTS = [
+  {
+    _id: "demo-1",
+    id: "demo-1",
+    slug: "custom-name-board",
+    title: "Custom Name Board",
+    description: "Laser-cut customizable name board — demo product",
+    price: 899,
+    category: "nameboard",
+    images: ["/demo/nameboard-1.jpg"],
+    isCustomizable: true,
+    customizationSchema: {
+      text: { type: "text", label: "Text", default: "Your Name" },
+      fontFamily: {
+        type: "select",
+        label: "Font",
+        options: ["serif", "sans-serif"],
+        default: "serif",
+      },
+      fontSize: {
+        type: "range",
+        label: "Size",
+        min: 18,
+        max: 120,
+        default: 48,
+      },
+      color: { type: "color", label: "Color", default: "#111827" },
+    },
+  },
+  {
+    _id: "demo-2",
+    id: "demo-2",
+    slug: "engraved-gift-box",
+    title: "Engraved Gift Box",
+    description: "Personalized gift box — demo",
+    price: 499,
+    category: "gift",
+    images: ["/demo/giftbox-1.jpg"],
+    isCustomizable: true,
+    customizationSchema: {
+      text: { type: "text", label: "Message", default: "Happy Birthday" },
+      fontFamily: {
+        type: "select",
+        label: "Font",
+        options: ["serif", "sans-serif"],
+        default: "sans-serif",
+      },
+      color: { type: "color", label: "Ink Color", default: "#111827" },
+    },
+  },
+  {
+    _id: "demo-3",
+    id: "demo-3",
+    slug: "precision-gear",
+    title: "Precision Gear",
+    description: "High precision component — demo",
+    price: 1299,
+    category: "component",
+    images: ["/demo/gear-1.jpg"],
+    isCustomizable: false,
+  },
+];
