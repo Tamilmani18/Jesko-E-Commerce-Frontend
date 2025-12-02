@@ -15,6 +15,7 @@ import Profile from "./routes/Profile";
 import PaymentSuccess from "./routes/PaymentSuccess";
 import OrderDetails from "./routes/OrderDetails";
 import ProductSearch from "./routes/ProductSearch";
+import Orders from "./routes/Orders";
 
 export default function App() {
   return (
@@ -30,6 +31,7 @@ export default function App() {
           <Route path="/admin/*" element={<AdminDashboard />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/payment-success" element={<PaymentSuccess />} />
+          <Route path="/orders" element={<Orders />} />
           <Route path="/orders/:id" element={<OrderDetails />} />
           <Route path="/search" element={<ProductSearch />} />
           <Route path="*" element={<NotFound />} />
